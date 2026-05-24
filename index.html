@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disease Diagnosis System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<div id="loadingOverlay" class="loading-overlay">
+    <div class="loader">
+      <div class="pulse"></div>
+      <div class="medical-cross">+</div>
+    </div>
+</div>
+<body>
+  <div class="container">
+    <button id="showSymptomsBtn">Show Symptoms (English / Arabic)</button>
+    <h1>Disease Diagnosis System</h1>
+    <p>Enter your symptoms (comma separated):</p>
+    <input type="text" id="symptomsInput" placeholder="e.g. fever, cough, headache">
+    <button onclick="diagnose()">Diagnose</button>
+    
+    <!-- New button to show symptoms -->
+    
+    
+    <div id="result" class="result-box"></div>
+    <div id="symptomsList" class="symptoms-list"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
